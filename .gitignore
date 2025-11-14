@@ -4,5 +4,5 @@ build/
 *.jpeg
 *.png
 *.o
-*.exe
 .vscode/
+storage*/
