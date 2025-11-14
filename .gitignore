@@ -1,0 +1,8 @@
+# Ignore build artifacts and outputs
+build/
+*.jpg
+*.jpeg
+*.png
+*.o
+*.exe
+.vscode/
